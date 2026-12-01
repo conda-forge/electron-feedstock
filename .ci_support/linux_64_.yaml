@@ -20,6 +20,8 @@ expat:
 - '2'
 glib:
 - '2'
+libgbm:
+- '1.1'
 libudev:
 - '257'
 libxcb:

@@ -31,7 +31,7 @@ source:
   folder: electron
 
 build:
-  number: 0
+  number: 1
   skip: true  # [not (linux64 or aarch64 or osx or win64)]
   # Prebuilt upstream binaries: don't let conda-build patch them on macOS
   # (would invalidate the linker's ad-hoc signatures on arm64).

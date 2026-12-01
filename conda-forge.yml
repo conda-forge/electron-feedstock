@@ -1,6 +1,3 @@
-build_platform:
-  linux_aarch64: linux_64
-  osx_arm64: osx_64
 conda_forge_output_validation: true
 github:
   branch_name: main
@@ -13,3 +10,6 @@ linter:
     # Upstream binaries need macOS 12; constrain __osx directly instead of
     # raising c_stdlib_version, since nothing is compiled.
     - lint_stdlib
+provider:
+  linux_aarch64: default
+  osx_arm64: default
